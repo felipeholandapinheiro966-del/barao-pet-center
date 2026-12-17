@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Barão Pet Center — tudo para cuidar do seu pet. Confira nosso catálogo de produtos.">
+
+    <title>Barão Pet Center</title>
+
+    <link rel="icon" href="./logo.webp" type="image/webp">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="topbar">
+        <p>Barão Pet Center — Tudo para o seu melhor amigo!</p>
+    </div>
+
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="#" class="logo">
+                <img src="./logo.webp" alt="Barão Pet Center">
+            </a>
+
+            <nav class="nav">
+                <a href="#inicio">Início</a>
+                <a href="#categorias">Categorias</a>
+                <a href="#produtos">Produtos</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <a
+                class="header-whatsapp"
+                href="https://api.whatsapp.com/send?l=pt&phone=5511945556065&text=Poderia%20me%20ajudar?"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Fale conosco
+            </a>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="inicio">
+            <div class="container">
+
+                <div class="hero-image">
+                    <img
+                        src="./banner.png"
+                        alt="Cães, gatos, aves e roedores do Barão Pet Center"
+                    >
+                </div>
+
+                <div class="hero-content">
+                    <span class="hero-tag">BARÃO PET CENTER</span>
+
+                    <h1>Tudo para quem faz parte da família.</h1>
+
+                    <p>
+                        Encontre produtos para cuidar, alimentar e deixar
+                        seu companheiro ainda mais feliz.
+                    </p>
+
+                    <a href="#produtos" class="btn-primary">
+                        Conheça nossos produtos
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="benefits">
+            <div class="container benefits-grid">
+
+                <div class="benefit-item">
+                    <h3>Variedade</h3>
+                    <p>Produtos para diferentes tipos de pets.</p>
+                </div>
+
+                <div class="benefit-item">
+                    <h3>Praticidade</h3>
+                    <p>Consulte nossos produtos pelo catálogo.</p>
+                </div>
+
+                <div class="benefit-item">
+                    <h3>Atendimento</h3>
+                    <p>Fale diretamente com nossa equipe.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="categories section" id="categorias">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span>EXPLORE NOSSO CATÁLOGO</span>
+                    <h2>Encontre o que seu pet precisa</h2>
+                    <p>Confira nossas categorias de produtos.</p>
+                </div>
+
+                <div class="categories-grid" id="categories-grid">
+
+                    <a href="#produtos" class="category-card" data-category="Cães">
+                        <h3>Cães</h3>
+                    </a>
+
+                    <a href="#produtos" class="category-card" data-category="Gatos">
+                        <h3>Gatos</h3>
+                    </a>
+
+                    <a href="#produtos" class="category-card" data-category="Aves">
+                        <h3>Aves</h3>
+                    </a>
+
+                    <a href="#produtos" class="category-card" data-category="Roedores">
+                        <h3>Roedores</h3>
+                    </a>
+
+                    <a href="#produtos" class="category-card" data-category="Rações">
+                        <h3>Rações</h3>
+                    </a>
+
+                    <a href="#produtos" class="category-card" data-category="Petiscos">
+                        <h3>Petiscos</h3>
+                    </a>
+
+                    <a href="#produtos" class="category-card" data-category="Medicamentos">
+                        <h3>Medicamentos</h3>
+                    </a>
+
+                    <a href="#produtos" class="category-card" data-category="Higiene e beleza">
+                        <h3>Higiene e beleza</h3>
+                    </a>
+
+                    <a href="#produtos" class="category-card" data-category="Acessórios">
+                        <h3>Acessórios</h3>
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="products section" id="produtos">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span>NOSSOS PRODUTOS</span>
+                    <h2>Conheça nosso catálogo</h2>
+                    <p>Pesquise e encontre os produtos disponíveis.</p>
+                </div>
+
+                <div class="product-search">
+                    <input
+                        type="search"
+                        id="product-search"
+                        placeholder="Buscar produto..."
+                        aria-label="Buscar produto"
+                    >
+                </div>
+
+                <div class="product-grid" id="product-grid">
+                    <p class="loading-products">Carregando produtos...</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="contact section" id="contato">
+            <div class="container contact-content">
+
+                <div>
+                    <span>FALE COM A GENTE</span>
+                    <h2>Estamos esperando por você!</h2>
+                    <p>
+                        Precisa de ajuda para encontrar algum produto?
+                        Entre em contato pelo WhatsApp.
+                    </p>
+                </div>
+
+                <a
+                    href="https://api.whatsapp.com/send?l=pt&phone=5511945556065&text=Poderia%20me%20ajudar?"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-primary"
+                >
+                    Chamar no WhatsApp
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+                <img src="./logo.webp" alt="Barão Pet Center">
+                <p>Tudo para quem faz parte da família.</p>
+            </div>
+
+            <div class="footer-info">
+                <h3>Contato</h3>
+                <p>Av. Barão de Mauá, 1109 — Vila América</p>
+                <p>Mauá — SP</p>
+                <p>Segunda a sábado: 09h às 18h</p>
+                <p>nfepetbarao@gmail.com</p>
+                <p>(11) 94555-6065</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Barão Pet Center. Desenvolvido por Fusion.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="./script.js"></script>
+
+</body>
+</html>
